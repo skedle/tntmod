@@ -1,11 +1,11 @@
 package net.tntmaster.tntmod.datagen;
 
-import net.tntmaster.tntmod.Tntmod;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.world.level.block.Block;
 import net.minecraftforge.common.data.ExistingFileHelper;
+import net.tntmaster.tntmod.Tntmod;
 import net.tntmaster.tntmod.item.ModItems;
 import net.tntmaster.tntmod.util.ModTags;
 import org.jetbrains.annotations.Nullable;

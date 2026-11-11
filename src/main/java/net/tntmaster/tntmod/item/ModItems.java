@@ -1,15 +1,18 @@
 package net.tntmaster.tntmod.item;
 
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.SwordItem;
 import net.minecraftforge.common.ForgeSpawnEggItem;
-import net.tntmaster.tntmod.Tntmod;
-import net.tntmaster.tntmod.entity.ModEntities;
-import net.tntmaster.tntmod.item.custom.FuelItem;
-import net.tntmaster.tntmod.item.custom.LedgBarItem;
-import net.minecraft.world.item.*;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import net.tntmaster.tntmod.Tntmod;
+import net.tntmaster.tntmod.entity.ModEntities;
+import net.tntmaster.tntmod.item.custom.FuelItem;
+import net.tntmaster.tntmod.item.custom.LedgBarItem;
 import net.tntmaster.tntmod.item.custom.TapeItem;
 import net.tntmaster.tntmod.sound.ModSounds;
 

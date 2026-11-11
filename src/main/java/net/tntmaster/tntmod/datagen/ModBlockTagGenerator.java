@@ -1,12 +1,12 @@
 package net.tntmaster.tntmod.datagen;
 
-import net.tntmaster.tntmod.Tntmod;
-import net.tntmaster.tntmod.block.ModBlocks;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraftforge.common.data.BlockTagsProvider;
 import net.minecraftforge.common.data.ExistingFileHelper;
+import net.tntmaster.tntmod.Tntmod;
+import net.tntmaster.tntmod.block.ModBlocks;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;

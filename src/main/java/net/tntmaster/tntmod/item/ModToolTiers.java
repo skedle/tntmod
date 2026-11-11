@@ -1,13 +1,13 @@
 package net.tntmaster.tntmod.item;
 
-import net.tntmaster.tntmod.Tntmod;
-import net.tntmaster.tntmod.util.ModTags;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.Tiers;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraftforge.common.ForgeTier;
 import net.minecraftforge.common.TierSortingRegistry;
+import net.tntmaster.tntmod.Tntmod;
+import net.tntmaster.tntmod.util.ModTags;
 
 import java.util.List;
 

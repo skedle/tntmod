@@ -63,3 +63,23 @@ with credit to it's authors.
 Forge Mod Loader downloads components from the Minecraft Coder Pack
 (http://mcp.ocean-labs.de/index.php/Main_Page) with kind permission from the MCP team.
 
+Toby Fox: Credit
+The following assets use compositions/sounds originally arranged/created by Toby Fox:
+~/main/resources/assets/sounds/spear_of_justice.ogg
+~/main/resources/assets/sounds/jaraona.ogg
+~/main/resources/assets/sounds/ja_orange.ogg
+~/main/resources/assets/sounds/flowery_goodbye.ogg
+
+Roger Waters/Pink Floyd: Credit
+The following assets use compositions originally arranged by Roger Waters and performed by Pink Floyd:
+~/main/resources/assets/sounds/brain_damage.ogg
+
+Gravity Falls: Credit
+The following assets use compositions originally arranged by the writers of Gravity Falls and performed by the cast of Gravity Falls:
+~/main/resources/assets/sounds/disco_girl.ogg
+
+Pixabay: Credit
+The following assets were licensed under the Pixabay content license (https://pixabay.com/service/license-summary/)
+~/main/resources/assets/sounds/tape_enject.ogg
+~/main/resources/assets/sounds/tape_insert.ogg
+

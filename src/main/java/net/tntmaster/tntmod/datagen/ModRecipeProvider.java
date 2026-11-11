@@ -1,7 +1,5 @@
 package net.tntmaster.tntmod.datagen;
 
-import net.tntmaster.tntmod.Tntmod;
-import net.tntmaster.tntmod.item.ModItems;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
 import net.minecraft.tags.ItemTags;
@@ -11,6 +9,8 @@ import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 import net.minecraft.world.level.ItemLike;
 import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
+import net.tntmaster.tntmod.Tntmod;
+import net.tntmaster.tntmod.item.ModItems;
 
 import java.util.List;
 import java.util.function.Consumer;

@@ -12,5 +12,5 @@ Launch game
 
 Licensing:
 The original source code of this mod is licensed under the MIT license (see LICENSE-CODE.txt).
-The original textures and models of this mod are licensed under the CC0 1.0 license (see LICENSE-ASSETS.txt)
-All third party assets are not subject to either of these licenses and are subject to their original licenses.
+The original textures and models of this mod are licensed under the CC0 1.0 license (see LICENSE-ASSETS.txt).
+All third party assets are not subject to either of these licenses and are subject to their original licenses & copyright (see CREDITS.txt).

@@ -1,15 +1,8 @@
 package net.tntmaster.tntmod;
 
 import com.mojang.logging.LogUtils;
-import net.minecraft.client.renderer.entity.EntityRenderers;
-import net.minecraft.world.level.block.FlowerPotBlock;
-import net.tntmaster.tntmod.block.ModBlocks;
-import net.tntmaster.tntmod.block.entity.ModBlockEntities;
-import net.tntmaster.tntmod.entity.ModEntities;
-import net.tntmaster.tntmod.entity.client.PupfIshRenderer;
-import net.tntmaster.tntmod.entity.client.ShelbFishRenderer;
-import net.tntmaster.tntmod.item.ModCreativeModeTabs;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
@@ -17,6 +10,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraftforge.api.distmarker.Dist;
@@ -33,11 +27,17 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
+import net.tntmaster.tntmod.block.ModBlocks;
+import net.tntmaster.tntmod.block.entity.ModBlockEntities;
+import net.tntmaster.tntmod.entity.ModEntities;
+import net.tntmaster.tntmod.entity.client.PupfIshRenderer;
+import net.tntmaster.tntmod.entity.client.ShelbFishRenderer;
+import net.tntmaster.tntmod.item.ModCreativeModeTabs;
+import net.tntmaster.tntmod.item.ModItems;
 import net.tntmaster.tntmod.networking.ModPackets;
 import net.tntmaster.tntmod.sound.ModSounds;
 import net.tntmaster.tntmod.util.ModStats;
 import org.slf4j.Logger;
-import net.tntmaster.tntmod.item.ModItems;
 
 // The value here should match an entry in the META-INF/mods.toml file
 @Mod(Tntmod.MODID)
