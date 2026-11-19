@@ -34,19 +34,10 @@ public class ModItems {
     public static final RegistryObject<Item> WORLD_ESSENCE = ITEMS.register("world_essence",
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
 
-    public static final RegistryObject<Item> BOMB_CORE = ITEMS.register("bomb_core",
-            () -> new Item(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
-
     public static final RegistryObject<Item> MOON_ESSENCE = ITEMS.register("moon_essence",
             () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
 
     public static final RegistryObject<Item> EMPTY_BOTTLE = ITEMS.register("empty_bottle",
-            () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> AMBER = ITEMS.register("amber",
-            () -> new Item(new Item.Properties()));
-
-    public static final RegistryObject<Item> TOADSTONE = ITEMS.register("toadstone",
             () -> new Item(new Item.Properties()));
 
     public static final RegistryObject<Item> CAMELLIA = ITEMS.register("camellia",
@@ -55,14 +46,8 @@ public class ModItems {
     public static final RegistryObject<Item> RUNE1 = ITEMS.register("rune1",
             () -> new Item(new Item.Properties()));
 
-    public static final RegistryObject<Item> THUNDER_STONE = ITEMS.register("thunder_stone",
-            () -> new Item(new Item.Properties().rarity(Rarity.RARE)));
-
     public static final RegistryObject<Item> TICKET = ITEMS.register("ticket",
             () -> new Item(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
-
-    public static final RegistryObject<Item> SPIRIT_SEEDS = ITEMS.register("spirit_seeds",
-            () -> new Item(new Item.Properties()));
 
     // --------------------------------------------------------------------------------------------------------------------------------
     // Food

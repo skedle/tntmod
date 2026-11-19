@@ -23,16 +23,11 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.CUT_SAPPHIRE);
         simpleItem(ModItems.SAPPHIRE_LENS);
         simpleItem(ModItems.WORLD_ESSENCE);
-        simpleItem(ModItems.BOMB_CORE);
         simpleItem(ModItems.MOON_ESSENCE);
         simpleItem(ModItems.EMPTY_BOTTLE);
-        simpleItem(ModItems.AMBER);
-        simpleItem(ModItems.TOADSTONE);
         simpleItem(ModItems.CAMELLIA);
         simpleItem(ModItems.RUNE1);
-        simpleItem(ModItems.THUNDER_STONE);
         simpleItem(ModItems.TICKET);
-        simpleItem(ModItems.SPIRIT_SEEDS);
 
         simpleItem(ModItems.PARASITE);
         simpleItem(ModItems.LEDGBAR);

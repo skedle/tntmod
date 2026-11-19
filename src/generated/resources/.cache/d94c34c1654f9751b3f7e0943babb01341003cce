@@ -1,6 +1,4 @@
-// 1.20.1	2026-09-16T22:14:41.26268983	Item Models: tntmod
-4e749630d468a7d07addf1639f536a4567c83763 assets/tntmod/models/item/amber.json
-1f1ec68e54312d6a91ad53cfe27ff834b8e1f8e3 assets/tntmod/models/item/bomb_core.json
+// 1.20.1	2026-11-19T00:33:06.004614548	Item Models: tntmod
 faa32a58b2aff8ff149da2ca8278dc6dec0e2cf8 assets/tntmod/models/item/camellia.json
 459d7f4460cd449c1fb73fee45382bf959e67299 assets/tntmod/models/item/cut_sapphire.json
 aa0cc20c2fc8ff4de07c14f736243acc5205163a assets/tntmod/models/item/empty_bottle.json
@@ -15,9 +13,6 @@ c5973d7afb1b8cfc8ec69fcb447ea26f84a9444c assets/tntmod/models/item/rough_sapphir
 e880dc76609f4ba5237aab85e74de0284cf0943b assets/tntmod/models/item/rune1.json
 7e1f3463cade2ba4f39753b732cc7d92e1dbc86f assets/tntmod/models/item/sapphire_lens.json
 59df583c2f2c3943417ca98456e3384bf93fec9c assets/tntmod/models/item/shelbfish_spawn_egg.json
-c749667aa596f875de8ce54980276421e2028587 assets/tntmod/models/item/spirit_seeds.json
 e9d7b29f53fc33d8660d9bf03a270e8480e4bff1 assets/tntmod/models/item/tallow.json
-601cc81496a2611e5f03f07315461188cd5bfd6e assets/tntmod/models/item/thunder_stone.json
 7a99ed6b48448b32a7733cb95b178af319f0b4ed assets/tntmod/models/item/ticket.json
-415216a378e23c1419be5f338abeb8ed8b480ef6 assets/tntmod/models/item/toadstone.json
 3e77bbbc12af741dcad904ce82ee4df839fd41c2 assets/tntmod/models/item/world_essence.json

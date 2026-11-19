@@ -23,16 +23,11 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.CUT_SAPPHIRE.get());
                         pOutput.accept(ModItems.SAPPHIRE_LENS.get());
                         pOutput.accept(ModItems.WORLD_ESSENCE.get());
-                        pOutput.accept(ModItems.BOMB_CORE.get());
                         pOutput.accept(ModItems.MOON_ESSENCE.get());
                         pOutput.accept(ModItems.EMPTY_BOTTLE.get());
-                        pOutput.accept(ModItems.AMBER.get());
-                        pOutput.accept(ModItems.TOADSTONE.get());
                         pOutput.accept(ModItems.CAMELLIA.get());
                         pOutput.accept(ModItems.RUNE1.get());
-                        pOutput.accept(ModItems.THUNDER_STONE.get());
                         pOutput.accept(ModItems.TICKET.get());
-                        pOutput.accept(ModItems.SPIRIT_SEEDS.get());
 
                         pOutput.accept(ModBlocks.SAPPHIRE_BLOCK.get());
                         pOutput.accept(ModBlocks.TAPE_PLAYER.get());
