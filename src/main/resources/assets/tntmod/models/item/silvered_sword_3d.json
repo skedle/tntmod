@@ -3,8 +3,8 @@
 	"credit": "Some_side_Person",
 	"texture_size": [32, 32],
 	"textures": {
-		"2": "silvered_sword",
-		"particle": "silvered_sword"
+		"2": "tntmod:item/silvered_sword_3d",
+		"particle": "tntmod:item/silvered_sword_3d"
 	},
 	"elements": [
 		{
