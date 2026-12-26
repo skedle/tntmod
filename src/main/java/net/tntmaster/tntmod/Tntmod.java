@@ -29,6 +29,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.tntmaster.tntmod.block.ModBlocks;
 import net.tntmaster.tntmod.block.entity.ModBlockEntities;
+import net.tntmaster.tntmod.effects.ModEffects;
 import net.tntmaster.tntmod.entity.ModEntities;
 import net.tntmaster.tntmod.entity.client.PupfIshRenderer;
 import net.tntmaster.tntmod.entity.client.ShelbFishRenderer;
@@ -83,6 +84,7 @@ public class Tntmod
         ModBlockEntities.register(modEventBus);
         ModEntities.register(modEventBus);
         ModStats.register(modEventBus);
+        ModEffects.register(modEventBus);
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);

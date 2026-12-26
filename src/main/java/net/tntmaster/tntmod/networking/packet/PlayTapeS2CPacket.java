@@ -31,6 +31,7 @@ public class PlayTapeS2CPacket {
     public boolean handle(Supplier<NetworkEvent.Context> supplier) {
         NetworkEvent.Context context = supplier.get();
         context.enqueueWork(() -> {
+            // in client
             if (!(tapeItem.getItem() instanceof TapeItem)) {
                 return;
             }

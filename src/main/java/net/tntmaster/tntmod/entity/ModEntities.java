@@ -14,11 +14,11 @@ public class ModEntities {
             DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, Tntmod.MODID);
 
     public static final RegistryObject<EntityType<PupfishEntity>> PUPFISH =
-            ENTITY_TYPES.register("pupfish", () -> EntityType.Builder.of(PupfishEntity::new, MobCategory.WATER_AMBIENT)
+            ENTITY_TYPES.register("pupfish", () -> EntityType.Builder.of(PupfishEntity::new, MobCategory.AMBIENT)
                     .sized(.3f, .6f).build("pupfish"));
 
     public static final RegistryObject<EntityType<PupfishEntity>> SHELBFISH =
-            ENTITY_TYPES.register("shelbfish", () -> EntityType.Builder.of(PupfishEntity::new, MobCategory.WATER_AMBIENT)
+            ENTITY_TYPES.register("shelbfish", () -> EntityType.Builder.of(PupfishEntity::new, MobCategory.AMBIENT)
                     .sized(.3f, .6f).build("shelbfish"));
 
     public static void register(IEventBus eventBus) {

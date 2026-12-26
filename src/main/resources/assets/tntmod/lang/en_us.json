@@ -50,5 +50,8 @@
 
   "tooltip.tntmod.ledg_bar.tooltip": "Makes you feel Invincible!",
 
-  "creativetab.tnt_tab": "TNT Mod"
+  "key.category.tntmod.tntmod": "TnTMod",
+  "key.tntmod.test": "Test Key",
+
+  "creativetab.tnt_tab": "TnTMod"
 }

@@ -32,7 +32,6 @@ public class ExampleC2SPacket {
 
             EntityType.PIG.spawn(level, (ItemStack) null, null, player.blockPosition(),
                     MobSpawnType.COMMAND, true,true);
-
         });
         return true;
     }
