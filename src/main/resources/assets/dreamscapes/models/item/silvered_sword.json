@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "dreamscapes:item/silvered_sword_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "dreamscapes:item/silvered_sword_2d"
+    },
+    "ground": {
+      "parent": "dreamscapes:item/silvered_sword_2d"
+    },
+    "fixed": {
+      "parent": "dreamscapes:item/silvered_sword_2d"
+    }
+  }
+}

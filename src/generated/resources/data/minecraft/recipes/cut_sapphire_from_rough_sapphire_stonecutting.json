@@ -2,7 +2,7 @@
   "type": "minecraft:stonecutting",
   "count": 1,
   "ingredient": {
-    "item": "tntmod:rough_sapphire"
+    "item": "dreamscapes:rough_sapphire"
   },
-  "result": "tntmod:cut_sapphire"
+  "result": "dreamscapes:cut_sapphire"
 }

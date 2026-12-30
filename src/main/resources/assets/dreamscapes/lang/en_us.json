@@ -1,0 +1,57 @@
+{
+  "item.dreamscapes.rough_sapphire": "Rough Sapphire",
+  "item.dreamscapes.cut_sapphire": "Cut Sapphire",
+  "item.dreamscapes.sapphire_lens": "Sapphire_Lens",
+  "item.dreamscapes.world_essence": "World Essence",
+  "item.dreamscapes.moon_essence": "Moon Essence",
+  "item.dreamscapes.empty_bottle": "Empty Bottle",
+  "item.dreamscapes.camellia": "Camellia",
+  "item.dreamscapes.rune1": "Rune",
+  "item.dreamscapes.ticket": "Carnival Ticket",
+
+  "item.dreamscapes.pupfish_spawn_egg": "Pupfish Spawn Egg",
+  "item.dreamscapes.shelbfish_spawn_egg": "Shelbfish Spawn Egg",
+
+  "item.dreamscapes.tape_disco_girl": "Tape",
+  "item.dreamscapes.tape_disco_girl.desc": "Gravity Falls - Disco Girl",
+  "item.dreamscapes.tape_brain_damage":"Tape",
+  "item.dreamscapes.tape_brain_damage.desc": "Pink Floyd - Brain Damage",
+  "item.dreamscapes.tape_spear_of_justice":"Tape",
+  "item.dreamscapes.tape_spear_of_justice.desc": "Toby Fox - Spear of Justice",
+  "item.dreamscapes.test_tape": "Tape",
+  "item.dreamscapes.test_tape.desc": "???",
+  "item.dreamscapes.tape_unknown.desc": "???",
+
+  "block.dreamscapes.sapphire_block": "Sapphire Block",
+  "block.dreamscapes.tape_player": "Tape Player",
+  "block.dreamscapes.golden_flower": "Golden Flower",
+  "block.dreamscapes.potted_golden_flower": "Potted",
+
+  "item.dreamscapes.tallow": "Kuraokami Tallow",
+
+  "item.dreamscapes.parasite": "Parasite",
+  "item.dreamscapes.ledgbar": "Ledg Bar",
+
+  "item.dreamscapes.hook_sword": "Ghoulish Hook",
+  "item.dreamscapes.silvered_sword": "Silvered Sword",
+  "item.dreamscapes.amethyst_sword": "Amethyst Sword",
+  "item.dreamscapes.parasite_sword": "Parasword",
+  "item.dreamscapes.claw_scythe": "Claw of Lolth",
+
+  "item.dreamscapes.ogre_mask": "Ogre Mask",
+  "item.dreamscapes.owl_mask": "Owl Mask",
+
+  "entity.dreamscapes.pupfish": "Godshome Pupfish",
+  "entity.dreamscapes.shelbfish": "Shelbfish",
+
+  "sounds.dreamscapes.jarona": "Jarona",
+
+  "stat.dreamscapes.jarona": "Jarona",
+
+  "tooltip.dreamscapes.ledg_bar.tooltip": "Makes you feel Invincible!",
+
+  "key.category.dreamscapes.dreamscapes": "dreamscapes",
+  "key.dreamscapes.test": "Test Key",
+
+  "creativetab.tnt_tab": "dreamscapes"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "minecraft:buttons"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    " B ",
+    "G G",
+    " G "
+  ],
+  "result": {
+    "item": "dreamscapes:empty_bottle"
+  },
+  "show_notification": true
+}

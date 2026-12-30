@@ -1,0 +1,65 @@
+{
+  "disco_girl":{
+    "sounds": [
+      {
+        "name": "dreamscapes:disco_girl",
+        "stream": true
+      }
+    ]
+  },
+
+  "lemons":{
+    "sounds": [
+      {
+        "name": "dreamscapes:lemons",
+        "stream": true
+      }
+    ]
+  },
+  "brain_damage":{
+    "sounds": [
+      {
+        "name": "dreamscapes:brain_damage",
+        "stream": true
+      }
+    ]
+  },
+  "spear_of_justice":{
+    "sounds": [
+      {
+        "name": "dreamscapes:spear_of_justice",
+        "stream": true
+      }
+    ]
+  },
+  "jarona": {
+    "subtitles": "sounds.dreamscapes.jarona",
+    "sounds": [
+      "dreamscapes:jarona"
+    ]
+  },
+  "flowery_goodbye": {
+    "subtitles": "sounds.dreamscapes.flowery_goodbye",
+    "sounds": [
+      "dreamscapes:flowery_goodbye"
+    ]
+  },
+  "ja_orange": {
+    "subtitles": "sounds.dreamscapes.ja_orange",
+    "sounds": [
+      "dreamscapes:ja_orange"
+    ]
+  },
+  "tape_eject": {
+    "subtitles": "sounds.dreamscapes.tape_eject",
+    "sounds": [
+      "dreamscapes:tape_eject"
+    ]
+  },
+  "tape_insert": {
+    "subtitles": "sounds.dreamscapes.tape_insert",
+    "sounds": [
+      "dreamscapes:tape_insert"
+    ]
+  }
+}

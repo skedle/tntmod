@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dreamscapes:item/shelbfish_spawn_egg"
+  }
+}

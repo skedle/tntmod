@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "have_face=false": {
+      "model": "dreamscapes:block/golden_flower"
+    },
+    "have_face=true": {
+      "model": "dreamscapes:block/golden_flower_face"
+    }
+  }
+}

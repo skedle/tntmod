@@ -1,0 +1,18 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "dreamscapes:item/tape_brain_damage_3d"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "dreamscapes:item/tape_brain_damage_2d"
+    },
+    "ground": {
+      "parent": "dreamscapes:item/tape_brain_damage_2d"
+    },
+    "fixed": {
+      "parent": "dreamscapes:item/tape_brain_damage_2d"
+    }
+  }
+}

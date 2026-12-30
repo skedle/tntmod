@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dreamscapes:item/pupfish_spawn_egg"
+  }
+}
