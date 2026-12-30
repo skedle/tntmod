@@ -9,7 +9,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import net.tntmaster.dreamscapes.Dreamscapes;
 import net.tntmaster.dreamscapes.networking.packet.ExampleC2SPacket;
 import net.tntmaster.dreamscapes.networking.packet.PlayTapeS2CPacket;
-import net.tntmaster.dreamscapes.networking.packet.ReturnFromDreamscapeS2CPacket;
 import net.tntmaster.dreamscapes.networking.packet.StopTapeS2CPacket;
 
 public class ModPackets {
@@ -46,12 +45,6 @@ public class ModPackets {
                 .decoder(StopTapeS2CPacket::new)
                 .encoder(StopTapeS2CPacket::toBytes)
                 .consumerMainThread(StopTapeS2CPacket::handle)
-                .add();
-
-        net.messageBuilder(ReturnFromDreamscapeS2CPacket.class, id(), NetworkDirection.PLAY_TO_CLIENT)
-                .decoder(ReturnFromDreamscapeS2CPacket::new)
-                .encoder(ReturnFromDreamscapeS2CPacket::toBytes)
-                .consumerMainThread(ReturnFromDreamscapeS2CPacket::handle)
                 .add();
     }
     public static <MSG> void sendToServer(MSG message) {

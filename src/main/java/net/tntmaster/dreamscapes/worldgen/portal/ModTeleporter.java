@@ -1,6 +1,7 @@
 package net.tntmaster.dreamscapes.worldgen.portal;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -9,8 +10,6 @@ import net.minecraft.world.level.Level;
 import net.minecraftforge.common.util.ITeleporter;
 import net.tntmaster.dreamscapes.block.ModBlocks;
 import net.tntmaster.dreamscapes.block.custom.ModPortalBlock;
-import net.tntmaster.dreamscapes.networking.ModPackets;
-import net.tntmaster.dreamscapes.networking.packet.ReturnFromDreamscapeS2CPacket;
 import net.tntmaster.dreamscapes.worldgen.dimension.ModDimensions;
 
 import java.util.function.Function;
@@ -54,11 +53,11 @@ public class ModTeleporter implements ITeleporter {
             ServerPlayer pPlayer = (ServerPlayer) entity;
             if (pPlayer.getRespawnPosition() == null){
                 entity.teleportTo(destinationWorld.getSharedSpawnPos().getCenter().x, destinationWorld.getSharedSpawnPos().getCenter().y, destinationWorld.getSharedSpawnPos().getCenter().z);
-                ModPackets.sendToPlayer(new ReturnFromDreamscapeS2CPacket(false), pPlayer);
+                pPlayer.sendSystemMessage(Component.literal("You wake up in a field..."));
             }
             else {
                 entity.teleportTo(pPlayer.getRespawnPosition().getCenter().x, pPlayer.getRespawnPosition().getCenter().y, pPlayer.getRespawnPosition().getCenter().z);
-                ModPackets.sendToPlayer(new ReturnFromDreamscapeS2CPacket(true), pPlayer);
+                pPlayer.sendSystemMessage(Component.literal("You wake up in your bed..."));
             }
         }
         return entity;

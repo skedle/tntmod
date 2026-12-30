@@ -1,5 +1,5 @@
 {
-  "type": "dreamscapes:tntdim_type",
+  "type": "dreamscapes:dreamscapesdim_type",
   "generator": {
     "type": "minecraft:flat",
     "settings": {
