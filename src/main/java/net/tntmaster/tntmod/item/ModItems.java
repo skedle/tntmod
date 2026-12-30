@@ -13,8 +13,10 @@ import net.tntmaster.tntmod.Tntmod;
 import net.tntmaster.tntmod.entity.ModEntities;
 import net.tntmaster.tntmod.item.custom.FuelItem;
 import net.tntmaster.tntmod.item.custom.LedgBarItem;
+import net.tntmaster.tntmod.item.custom.ModItemTeleporter;
 import net.tntmaster.tntmod.item.custom.TapeItem;
 import net.tntmaster.tntmod.sound.ModSounds;
+import net.tntmaster.tntmod.worldgen.dimension.ModDimensions;
 
 public class ModItems {
     // Items
@@ -115,6 +117,12 @@ public class ModItems {
     public static final RegistryObject<Item> TAPE_SPEAR_OF_JUSTICE = ITEMS.register("tape_spear_of_justice",
             () -> new TapeItem(ModSounds.SPEAR_OF_JUSTICE, new Item.Properties().stacksTo(1).rarity(Rarity.RARE), 2340));
 
+    // --------------------------------------------------------------------------------------------------------------------------------
+    // Portal Items
+
+    // unfinished item
+    public static final RegistryObject<Item> DRACHMA = ITEMS.register("drachma",
+            () -> new ModItemTeleporter(ModDimensions.MEMORY_LEVEL_KEY, new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
 
     public static void  register(IEventBus eventBus) {
         ITEMS.register(eventBus);

@@ -28,10 +28,17 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModItems.CAMELLIA.get());
                         pOutput.accept(ModItems.RUNE1.get());
                         pOutput.accept(ModItems.TICKET.get());
+                        pOutput.accept(ModItems.DRACHMA.get());
 
                         pOutput.accept(ModBlocks.SAPPHIRE_BLOCK.get());
                         pOutput.accept(ModBlocks.TAPE_PLAYER.get());
                         pOutput.accept(ModBlocks.GOLDEN_FLOWER.get());
+
+                        pOutput.accept(ModBlocks.GUILT_PORTAL.get());
+                        pOutput.accept(ModBlocks.STAGE_PORTAL.get());
+                        pOutput.accept(ModBlocks.MEMORY_PORTAL.get());
+                        pOutput.accept(ModBlocks.MARTYR_PORTAL.get());
+                        pOutput.accept(ModBlocks.SKY_PORTAL.get());
 
                         pOutput.accept(ModItems.PARASITE.get());
                         pOutput.accept(ModItems.LEDGBAR.get());
@@ -61,6 +68,4 @@ public class ModCreativeModeTabs {
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);
     }
-
-
 }

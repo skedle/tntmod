@@ -15,8 +15,10 @@ import net.minecraftforge.registries.RegistryObject;
 import net.tntmaster.tntmod.Tntmod;
 import net.tntmaster.tntmod.block.custom.JaronaFlowerBlock;
 import net.tntmaster.tntmod.block.custom.JaronaFlowerPotBlock;
+import net.tntmaster.tntmod.block.custom.ModPortalBlock;
 import net.tntmaster.tntmod.block.custom.TapePlayerBlock;
 import net.tntmaster.tntmod.item.ModItems;
+import net.tntmaster.tntmod.worldgen.dimension.ModDimensions;
 
 import java.util.function.Supplier;
 
@@ -38,6 +40,21 @@ public class ModBlocks {
             () -> new JaronaFlowerPotBlock(() -> (FlowerPotBlock) Blocks.FLOWER_POT, ModBlocks.GOLDEN_FLOWER,
                     BlockBehaviour.Properties.copy(Blocks.POTTED_CORNFLOWER).noOcclusion()));
 
+    public static final RegistryObject<Block> GUILT_PORTAL = registerBlock("guilt_portal",
+            () -> new ModPortalBlock(ModDimensions.GUILT_LEVEL_KEY, BlockBehaviour.Properties.copy(Blocks.BEDROCK).noLootTable().noOcclusion()));
+
+    public static final RegistryObject<Block> STAGE_PORTAL = registerBlock("stage_portal",
+            () -> new ModPortalBlock(ModDimensions.STAGE_LEVEL_KEY, BlockBehaviour.Properties.copy(Blocks.BEDROCK).noLootTable().noOcclusion()));
+
+    public static final RegistryObject<Block> MEMORY_PORTAL = registerBlock("memory_portal",
+            () -> new ModPortalBlock(ModDimensions.MEMORY_LEVEL_KEY, BlockBehaviour.Properties.copy(Blocks.BEDROCK).noLootTable().noOcclusion()));
+
+    public static final RegistryObject<Block> MARTYR_PORTAL = registerBlock("martyr_portal",
+            () -> new ModPortalBlock(ModDimensions.MARTYR_LEVEL_KEY, BlockBehaviour.Properties.copy(Blocks.BEDROCK).noLootTable().noOcclusion()));
+
+    public static final RegistryObject<Block> SKY_PORTAL = registerBlock("sky_portal",
+            () -> new ModPortalBlock(ModDimensions.SKY_LEVEL_KEY, BlockBehaviour.Properties.copy(Blocks.BEDROCK).noLootTable().noOcclusion()));
+
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
         registerBlockItem(name, toReturn);
@@ -47,7 +64,6 @@ public class ModBlocks {
     private static <T extends Block> RegistryObject<Item> registerBlockItem(String name, RegistryObject<T> block) {
         return ModItems.ITEMS.register(name, () -> new BlockItem(block.get(), new Item.Properties()));
     }
-
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
